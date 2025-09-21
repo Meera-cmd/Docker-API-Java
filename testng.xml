@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="APITestSuite" verbose="1">
+    <test name="API Test">
+        <classes>
+            <class name="ApiTests"/>
+            <!-- If your ApiTests class is in a package, use the fully qualified name, e.g., com.example.api.ApiTests -->
+        </classes>
+    </test>
+</suite>
